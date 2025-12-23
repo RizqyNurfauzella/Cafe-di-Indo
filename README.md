@@ -258,8 +258,10 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 📞 Contact
 
+- Developer: Rizqy Nurfauzella
+- Email: fauzella171@gmail.com
+- GitHub: [https://github.com/RizqyNurfauzella](https://github.com/RizqyNurfauzella)
 - Website: [direktoricafe.id](https://direktoricafe.id)
-- Email: info@direktoricafe.id
 
 ## 🙏 Acknowledgments
 
